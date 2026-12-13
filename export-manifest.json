@@ -1,0 +1,113 @@
+{
+  "content_sha256": "855b6a86d1ebdf76f12910a6be47e3e56b5dce853685b49fdab86f89f280c0ac",
+  "excluded_path_count": 0,
+  "excluded_release_outputs": [],
+  "excluded_symlinks": [],
+  "files": [
+    {
+      "bytes": 24,
+      "mode": "100644",
+      "path": ".gitignore",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "e15b3efa303391e358910382f32457df2a41173d42047452c6d4ea11997ab4f4",
+      "source_blob": "84a535d04c07f438d3f6b47fff70325a12c9cfa6"
+    },
+    {
+      "bytes": 1145,
+      "mode": "100644",
+      "path": ".zenodo.json",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "1f484517c7df3ea56f02d3a894b3fe3640a71ac39a5639e92e2618eaf4294be3",
+      "source_blob": "d8129cce62de4470526a5b63721542bb9cf60893"
+    },
+    {
+      "bytes": 470,
+      "mode": "100644",
+      "path": "LICENSE",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "55bd30dbbfb4a62d77bfd74a183e68ac3fa392c12802e0b56ad02613b9248d7c",
+      "source_blob": "48fe1688b86d4e1feef1d929170e74cc8adff356"
+    },
+    {
+      "bytes": 172,
+      "mode": "100644",
+      "path": "Makefile",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "4717ad843d095cde7f58aa30c8ac1f7ac9018f0f22d6f386ba1f7979d6ef0cd0",
+      "source_blob": "b903c56ca909852e5f30df63318150777fee8db0"
+    },
+    {
+      "bytes": 513,
+      "mode": "100644",
+      "path": "PROVENANCE.md",
+      "role": "provenance",
+      "sha256": "5ad6d84ef41ebc14d96177f14076b32745aba38077f494f8421a819befe0cd55",
+      "source_blob": null
+    },
+    {
+      "bytes": 3513,
+      "mode": "100644",
+      "path": "README.md",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "516ccb85568dff4f4b6704b1b5e143b7173a3fc9e7856cd3a88b02164764f984",
+      "source_blob": "d6ef440e200be86cd207f1d9a2bbbffc673e5860"
+    },
+    {
+      "bytes": 1138,
+      "mode": "100644",
+      "path": "build.py",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "779f774444fe2dcdfc8f641934a92ada73f0ffc7227dcf637bad07ed89ee816d",
+      "source_blob": "1f80cad2769c1819455bba5d687fc15693ed040f"
+    },
+    {
+      "bytes": 567,
+      "mode": "100644",
+      "path": "flake.lock",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "9ae203c10f2e27ff1a11363a02ac43747d9766f8f17c975b5d825ed480d120cc",
+      "source_blob": "c06115a1e8e270fb2772ce0ef216d75ab95e492f"
+    },
+    {
+      "bytes": 2629,
+      "mode": "100644",
+      "path": "flake.nix",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "8c6e68012ee70585c3df5d4fdf7bd4dd3565c89ff019158545026ff230cd6cff",
+      "source_blob": "d714db96732ee20b4e8d7687b70c871458326634"
+    },
+    {
+      "bytes": 422368,
+      "mode": "100644",
+      "path": "main.pdf",
+      "rewrites": [],
+      "role": "release-output",
+      "sha256": "27ae210994f6759e225ee56ff0bd499b679ca7831aab5721fbfd91c5d5fd6bed",
+      "source_blob": "3070e77bb0120a5092925b2f1db20a1bef1c3fa4"
+    },
+    {
+      "bytes": 54943,
+      "mode": "100644",
+      "path": "main.tex",
+      "rewrites": [],
+      "role": "manuscript-source",
+      "sha256": "0728de9e0de5256cedff7d7974aad0380f5350abef71a8aa1504cd9b94c1f00b",
+      "source_blob": "91610f064de221bae9d1ce5f3a3e261fb38e4323"
+    }
+  ],
+  "github": "tavisrudd/sym5-griffiths-certificates",
+  "main_sources": [
+    "main.tex"
+  ],
+  "manifest_self_excluded": true,
+  "repository": "sym5-griffiths-certificates",
+  "schema_version": 1
+}
